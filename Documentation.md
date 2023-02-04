@@ -95,7 +95,7 @@ This function is called when the timer completes.
 
 # StateMachine
 > Type `sealed class` `<T, E>` **:** [BaseState](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate)  
-> └ [LinearStateMachine](https://github.com/learliet/test/wiki/Documentation#linearstatemachine), [NonLinearStateMachine](https://github.com/learliet/test/wiki/Documentation#nonlinearstatemachine)
+> └ [LinearStateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine), [NonLinearStateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine)
 
 The `StateMachine` class is used to represent a state machine. 
 <br/><br/>
