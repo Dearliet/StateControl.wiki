@@ -4,7 +4,7 @@
 
 # BaseState
 > Type `sealed class` `<T>` : [Listener](https://jd.papermc.io/paper/1.19/org/bukkit/event/Listener.html)  
-> └ [State](https://github.com/learliet/test/wiki/Documentation#state), [StateMachine](https://github.com/learliet/test/wiki/Documentation#statemachine)
+> └ [State](https://github.com/Dearliet/StateControl/wiki/Documentation#state), [StateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine)
 
 A base class representing all states and state machines. It implements the `Listener` interface, allowing for the creation of event handlers within sub-classes.
 <br/><br/>
@@ -36,10 +36,10 @@ Called when the base state is disabled.
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
 # State
-> Type `abstract class` `<T>` **:** [BaseState](https://github.com/learliet/test/wiki/Documentation#basestate)   
-> └ [TimerState](https://github.com/learliet/test/wiki/Documentation#timerstate)
+> Type `abstract class` `<T>` **:** [BaseState](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate)   
+> └ [TimerState](https://github.com/Dearliet/StateControl/wiki/Documentation#timerstate)
 
-The `State` class is used to represent a state in a [StateMachine](https://github.com/learliet/test/wiki/Documentation#statemachine).
+The `State` class is used to represent a state in a [StateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine).
 <br/><br/>
 
 ## Properties
@@ -50,7 +50,7 @@ Name | Type | Description
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
 # TimerState
-> Type `abstract class` `<T>` **:** [State](https://github.com/learliet/test/wiki/Documentation#state)   
+> Type `abstract class` `<T>` **:** [State](https://github.com/Dearliet/StateControl/wiki/Documentation#state)   
 
 The `TimerState` class counts down from a specified number of `units` and allows an action to be specified once the timer has run out.
 <br/><br/>
@@ -94,7 +94,7 @@ This function is called when the timer completes.
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
 # StateMachine
-> Type `sealed class` `<T, E>` **:** [BaseState](https://github.com/learliet/test/wiki/Documentation#basestate)  
+> Type `sealed class` `<T, E>` **:** [BaseState](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate)  
 > └ [LinearStateMachine](https://github.com/learliet/test/wiki/Documentation#linearstatemachine), [NonLinearStateMachine](https://github.com/learliet/test/wiki/Documentation#nonlinearstatemachine)
 
 The `StateMachine` class is used to represent a state machine. 
@@ -143,7 +143,7 @@ Called when the `StateMachine` transitions to another `BaseState`.
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
 # LinearStateMachine
-> Type `abstract class` `<T>` **:** [StateMachine](https://github.com/learliet/test/wiki/Documentation#statemachine)  
+> Type `abstract class` `<T>` **:** [StateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine)  
 
 `LinearStateMachine` is a concrete implementation of `StateMachine` that allows for traversing through a set of states in a linear fashion.
 <br/><br/>
@@ -175,7 +175,7 @@ Called when `previous()` is triggered and the state machine detects that the tar
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
 # NonLinearStateMachine
-> Type `abstract class` `<T, E>` **:** [StateMachine](https://github.com/learliet/test/wiki/Documentation#statemachine)  
+> Type `abstract class` `<T, E>` **:** [StateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine)  
 
 `NonLinearStateMachine` is a concrete implementation of `StateMachine` that allows for traversing through a set of states in a non-linear fashion.
 <br/><br/>
