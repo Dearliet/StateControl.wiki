@@ -96,13 +96,13 @@ enum class ExampleStateEnum {
 
 ## Defining the State Machine Class
 
-To define the state machine class, you need to specify the [`initStates`]() property. 
-- For a [`NonLinearStateMachine`](), the [`initStates`]() property requires a map of states using the previously defined `Enum` class. 
-- For a [`LinearStateMachine`](), the [`initStates`]() property requires a list of states.
+To define a [`StateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) class, you need to specify the [`initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-3) property. 
+- For a [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine), the [`initStates`]() property requires a map of states using the previously defined `Enum` class. 
+- For a [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine), the [`initStates`]() property requires a list of states.
 
 <br>
 
-> Here's a basic example of a [`NonLinearStateMachine`]() class:
+> Here's a basic example of a [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine) class:
 
 ```kotlin
 class ExampleNonLinearStateMachine(owner: JavaPlugin)
@@ -118,7 +118,7 @@ class ExampleNonLinearStateMachine(owner: JavaPlugin)
 
 <br>
 
-> And here's a basic example of a [`LinearStateMachine`]() class:
+> And here's a basic example of a [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine) class:
 
 ```kotlin
 class ExampleLinearStateMachine(owner: JavaPlugin)
@@ -133,9 +133,9 @@ class ExampleLinearStateMachine(owner: JavaPlugin)
 ```
 <br>
 
-Both [`State`]() and [`StateMachine`]() classes inherit from the [`BaseState`]() class, which provides basic methods and properties for a state. The [`BaseState`]() class is also used as the type parameter for the [`initStates`]() property, making it possible to nest state machines.
+Both [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) and [`StateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) classes inherit from the [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class, which provides basic methods and properties for a state. The [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class is also used as the type parameter for the [`initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-3) property, making it possible to nest state machines.
 
-Each time a state is disabled, the state machine creates a new instance of the [`BaseState`]() class to reset its memory. This is why the [`initStates`]() property requires a lambda function that returns an instance of a [`BaseState`]() class, instead of the instance itself.
+Each time a state is disabled, the state machine creates a new instance of the [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class to reset its memory. This is why the [`initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-3) property requires a lambda function that returns an instance of a [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class, instead of the instance itself.
 <br><br><br>
 
 # Transitions & Event Handling
