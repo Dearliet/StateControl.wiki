@@ -108,7 +108,6 @@ The class makes use of one additional type parameter, `E`, besides the `T` type 
 Name | Type | Description
 -- | -- | --
 `initStates` | `LinkedHashMap<E, () -> BaseState<T>>` | A `LinkedHashMap` that holds the constructors or factories.
-`states` | `LinkedHashMap<E, BaseState<T>>` | A `LinkedHashMap` that holds the fully-initialized `BaseState` instances.
 `startingStateKey` | `E` | The key of the starting `BaseState` in the state machine. Defaults to the first key in the `states` map.
 `activeStateKey` | `E` | Represents the key of the currently active `BaseState` in the state machine.
 
