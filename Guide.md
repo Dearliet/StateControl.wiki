@@ -51,11 +51,11 @@ When using the framework, you can choose between a [`NonLinearStateMachine`](htt
 
 ## Defining the State Classes
 
-To create a state machine, start by defining its state classes. A [`State`]() class outlines the behavior of a state and can be modified by overriding the [`onEnable()`]() and [`onDisable()`]() methods.
+To create a state machine, start by defining its state classes. A [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) class outlines the behavior of a state and can be modified by overriding the [`onEnable()`](https://github.com/Dearliet/StateControl/wiki/Documentation#onenable) and [`onDisable()`](https://github.com/Dearliet/StateControl/wiki/Documentation#ondisable) methods.
 
 <br>
 
-> Here's a basic example of a [`State`]() class:
+> Here's a basic example of a [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) class:
 
 ```kotlin
 class MyFirstState(owner: JavaPlugin, parentStateMachine: StateMachine<JavaPlugin, *>) 
@@ -73,9 +73,9 @@ class MyFirstState(owner: JavaPlugin, parentStateMachine: StateMachine<JavaPlugi
 
 <br>
 
-The type parameter of the [`State`]() class specifies the type of both the [`owner`]() of `MyFirstState` and the owner of its [`parentStateMachine`](), ensuring `MyFirstState` can only be used in a state machine with the same [`owner`]() type. The [`owner`]() variable is the object that the entire state machine structure belongs to (e.g. the minigame if the state is part of a minigame state machine).
+The type parameter of the [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) class specifies the type of both the [`owner`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties) of `MyFirstState` and the [`owner`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties) of its [`parentStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-1), ensuring `MyFirstState` can only be used in a state machine with the same [`owner`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties) type. The [`owner`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties) variable is the object that the entire state machine structure belongs to (e.g. the minigame if the state is part of a minigame state machine).
 
-Lastly, it's important to note that in order to use the transition functions of the [`parentStateMachine`]() property, it must be overridden as either a [`NonLinearStateMachine`]() or a [`LinearStateMachine`](). 
+Lastly, it's important to note that in order to use the transition functions of the [`parentStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-1) property, it must be overridden as either a [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine) or a [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine). 
 <br><br>
 
 ## Defining the Enum Class
