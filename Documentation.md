@@ -25,7 +25,7 @@ A base class representing all states and state machines. It implements the `List
 <br/><br/>
 
 ## Generic Types
-The class makes use of one type parameter, `T`, which represents the type of the `owner` object.
+The class makes use of one type parameter, `T`, which represents the type of the `owner` object and the `owner` object of `parentStateMachine`.
 <br/><br/>
 
 ## Properties
