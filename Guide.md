@@ -22,6 +22,23 @@ To get started, you will need to add the **State Control Framework** to your pro
 ```
 <br><br>
 
+# Initializing the Framework
+Now that you have access to the framework, simply pass it your plugin instance.
+This will enable the framework to manage event registrations and task scheduling using your plugin.
+
+<br>
+
+> Here's an example implementation:
+```kotlin
+class MyPlugin : JavaPlugin() {
+    
+    override fun onEnable() {
+        StateControl.setImplementation(this)
+    }
+}
+```
+<br><br>
+
 # Choosing a State Machine
 
 When using the framework, you can choose between a [`NonLinearStateMachine`]() and a [`LinearStateMachine`](). Here's how to decide which one is best for your needs:
@@ -209,6 +226,7 @@ Lastly, to start a state machine, simply create an instance of it and call its [
 class MyPlugin : JavaPlugin() {
 
     override fun onEnable() {
+	StateControl.setImplementation(this)
         ExampleNonLinearStateMachine(this).start()
     }
 }
