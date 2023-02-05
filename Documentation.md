@@ -108,7 +108,7 @@ The class makes use of one additional type parameter, `E`, besides the `T` type 
 Name | Type | Description
 -- | -- | --
 `initStates` | `LinkedHashMap<E, () -> BaseState<T>>` | A `LinkedHashMap` that holds the constructors or factories.
-`startingStateKey` | `E` | The key of the starting `BaseState` in the state machine. Defaults to the first key in the `states` map.
+`startingStateKey` | `E` | The key of the starting `BaseState` in the state machine. Defaults to the first key in the `initStates` map.
 `activeStateKey` | `E` | Represents the key of the currently active `BaseState` in the state machine.
 
 <br/>
@@ -117,11 +117,11 @@ Name | Type | Description
 ### `start()`
 > Returns `Unit`
 >
-> Throws `NoSuchElementException` if the `states` map is empty
+> Throws `NoSuchElementException` if the `initStates` map is empty
 >
 > Throws `IllegalArgumentException` if the `startingStateKey` is invalid
 
-Transitions to the `BaseState` represented by the `startingStateKey` in the `states` map.
+Transitions to the `BaseState` represented by the `startingStateKey` in the `initStates` map.
 <br/><br/>
 
 ### `cancelRoot()`
@@ -151,25 +151,25 @@ Called when the `StateMachine` transitions to another `BaseState`.
 ### `next()`
 > Returns `Unit`
 
-Transitions to the next `BaseState` in the `states` map. Has no effect if the state machine has not been started.
+Transitions to the next `BaseState` in the `initStates` map. Has no effect if the state machine has not been started.
 <br/><br/>
 
 ### `previous()`
 > Returns `Unit`
 
-Transitions to the previous `BaseState` in the `states` map. Has no effect if the state machine has not been started.
+Transitions to the previous `BaseState` in the `initStates` map. Has no effect if the state machine has not been started.
 <br/><br/>
 
 ### `onExceedUpperBound()`
 > Returns `Unit`
 
-Called when `next()` is triggered and the state machine detects that the target index is not within the bounds of the `states` map.
+Called when `next()` is triggered and the state machine detects that the target index is not within the bounds of the `initStates` map.
 <br/><br/>
 
 ### `onExceedLowerBound()`
 > Returns `Unit`
 
-Called when `previous()` is triggered and the state machine detects that the target index is not within the bounds of the `states` map.
+Called when `previous()` is triggered and the state machine detects that the target index is not within the bounds of the `initStates` map.
 
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -189,6 +189,6 @@ Name | Datatype | Description
 -- | -- | --
 `stateKey` | `E` | The key of the `BaseState` to transition to.
 
-Transitions to the `BaseState` represented by `stateKey`.
+Transitions to the `BaseState` represented by `stateKey` in the `initStates` map.
 
 <br><br>
