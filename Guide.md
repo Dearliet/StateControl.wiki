@@ -44,7 +44,7 @@ class MyPlugin : JavaPlugin() {
 When using the framework, you can choose between a [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine) and a [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine). Here's how to decide which one is best for your needs:
 
 1. Use the [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine) if you want more flexibility in terms of state transitions. With its [`goto()`](https://github.com/Dearliet/StateControl/wiki/Documentation#gotostatekey) method, you can freely transition between any states.
-2. Use the [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine) if you want to easily re-order states. The [`next(https://github.com/Dearliet/StateControl/wiki/Documentation#next)`]() and [`previous()`](https://github.com/Dearliet/StateControl/wiki/Documentation#previous) methods in this type of state machine are relative, meaning transitions are based on the position of states in a sequence, not specific state names.
+2. Use the [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine) if you want to easily re-order states. The [`next()`](https://github.com/Dearliet/StateControl/wiki/Documentation#next) and [`previous()`](https://github.com/Dearliet/StateControl/wiki/Documentation#previous) methods in this type of state machine are relative, meaning transitions are based on the position of states in a sequence, not specific state names.
 <br><br><br>
 
 # Creating a State Machine
