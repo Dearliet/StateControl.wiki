@@ -5,7 +5,7 @@
 # StateControl
 > Type `object`
 
-A singleton object that operates as the primary point of entry for accessing the plugin instance in the StateControl framework.
+A singleton object that operates as the primary point of entry for accessing the plugin instance.
 <br/><br/>
 
 ## Methods
