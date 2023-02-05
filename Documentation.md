@@ -116,13 +116,13 @@ The `StateMachine` class is used to represent a state machine.
 <br/><br/>
 
 ## Generic Types
-The class makes use of one additional type parameter, `E`, besides the `T` type parameter of the `BaseState` class. The `E` type parameter represents the enumeration type that keys the states within the state machine.
+The class makes use of one additional type parameter, `E`, besides the `T` type parameter of the `BaseState` class. The `E` type parameter represents the type of object that keys the states within the state machine.
 <br/><br/>
 
 ## Properties
 Name | Type | Description
 -- | -- | --
-`initStates` | `LinkedHashMap<E, () -> BaseState<T>>` | A `LinkedHashMap` that holds the constructors or factories.
+`initStates` | `Any` | Holds the state constructors or factories.
 `startingStateKey` | `E` | The key of the starting `BaseState` in the state machine. Defaults to the first key in the `initStates` map.
 `activeStateKey` | `E` | Represents the key of the currently active `BaseState` in the state machine.
 
