@@ -9,8 +9,12 @@ A singleton object that operates as the primary point of entry for accessing the
 <br/><br/>
 
 ## Methods
-### `setImplementation()`
+### `setImplementation(plugin)`
 > Returns `Unit`
+
+Name | Datatype | Description
+-- | -- | --
+`plugin` | `JavaPlugin` | The plugin to be used.
 
 Sets the implementation to be used by the framework.
 <br/><br/>
