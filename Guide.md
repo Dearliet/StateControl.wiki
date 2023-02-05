@@ -97,8 +97,8 @@ enum class ExampleStateEnum {
 ## Defining the State Machine Class
 
 To define a [`StateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) class, you need to specify the [`initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-3) property. 
-- For a [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine), the [`NonLinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-4) property requires a map of states using the previously defined `Enum` class. 
-- For a [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine), the [`LinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-5) property requires a list of states.
+- The [`NonLinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-4) property requires a map of states using the previously defined `Enum` class. 
+- The [`LinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-5) property requires a list of states.
 
 <br>
 
