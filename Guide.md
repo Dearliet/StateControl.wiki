@@ -6,7 +6,8 @@
 
 To get started, you will need to add the **State Control Framework** to your project. You can do this by including the framework in your dependencies or by downloading the source code and adding it to your project manually.
 
-## Using Maven
+<br>
+
 ```xml
 <repository>
     <id>jitpack.io</id>
@@ -18,20 +19,6 @@ To get started, you will need to add the **State Control Framework** to your pro
     <artifactId>state-control</artifactId>
     <version>1.0.0</version>
 </dependency>
-```
-
-## Using Gradle
-```groovy
-allprojects {
-    repositories {
-	...
-        maven { url 'https://jitpack.io' }
-    }
-}
-
-dependencies {
-    implementation 'com.github.dearliet:state-control:1.0.0'
-}
 ```
 <br><br>
 
