@@ -2,6 +2,21 @@
 
 <br>
 
+# StateControl
+> Type `object`
+
+A singleton object that serves as the central access point to the plugin instance within the StateControl framework.
+<br/><br/>
+
+## Methods
+### `setImplementation()`
+> Returns `Unit`
+
+Sets the implementation to be used by the framework.
+<br/><br/>
+
+<br>
+
 # BaseState
 > Type `sealed class` `<T>` : [Listener](https://jd.papermc.io/paper/1.19/org/bukkit/event/Listener.html)  
 > └ [State](https://github.com/Dearliet/StateControl/wiki/Documentation#state), [StateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine)
