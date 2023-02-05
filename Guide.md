@@ -6,8 +6,6 @@
 
 To get started, you will need to add the **State Control Framework** to your project. You can do this by including the framework in your dependencies or by downloading the source code and adding it to your project manually.
 
-<br>
-
 ## Using Maven
 ```xml
 <repository>
@@ -21,7 +19,6 @@ To get started, you will need to add the **State Control Framework** to your pro
     <version>1.0.0</version>
 </dependency>
 ```
-<br>
 
 ## Using Gradle
 ```groovy
