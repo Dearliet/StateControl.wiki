@@ -162,6 +162,13 @@ Called when the `StateMachine` transitions to another `BaseState`.
 `LinearStateMachine` is a concrete implementation of `StateMachine` that allows for traversing through a set of states in a linear fashion.
 <br/><br/>
 
+## Properties
+Name | Type | Description
+-- | -- | --
+`└initStates` | `List<() -> BaseState<T>>` | A `List` that holds the constructors or factories.
+
+<br/>
+
 ## Methods
 ### `next()`
 > Returns `Unit`
@@ -193,6 +200,13 @@ Called when `previous()` is triggered and the state machine detects that the tar
 
 `NonLinearStateMachine` is a concrete implementation of `StateMachine` that allows for traversing through a set of states in a non-linear fashion.
 <br/><br/>
+
+## Properties
+Name | Type | Description
+-- | -- | --
+`└initStates` | `LinkedHashMap<E, () -> BaseState<T>>` | A `LinkedHashMap` that holds the constructors or factories.
+
+<br/>
 
 ## Methods
 ### `goto(stateKey)`
