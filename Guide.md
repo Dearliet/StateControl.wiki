@@ -17,7 +17,7 @@ To get started, you will need to add the **State Control Framework** to your pro
 <dependency>
     <groupId>com.github.Dearliet</groupId>
     <artifactId>StateControl</artifactId>
-    <version>1.0.0</version>
+    <version>v1.0.0</version>
 </dependency>
 ```
 <br><br>
