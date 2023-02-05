@@ -80,7 +80,7 @@ Lastly, it's important to note that in order to use the transition functions of 
 
 ## Defining the Enum Class
 
-For a [`NonLinearStateMachine`](), define an `Enum` class to represent the different states in the state machine. The `Enum` class will serve as the key for each state in the state machine. When using the [`goto()`]() function, you'll need to specify the desired state by inputting its corresponding `Enum` value.
+For a [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine), define an `Enum` class to represent the different states in the state machine. The `Enum` class will serve as the key for each state in the state machine. When using the [`goto()`](https://github.com/Dearliet/StateControl/wiki/Documentation#gotostatekey) function, you'll need to specify the desired state by inputting its corresponding `Enum` value.
 
 <br>
 
