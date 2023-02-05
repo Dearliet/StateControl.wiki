@@ -97,8 +97,8 @@ enum class ExampleStateEnum {
 ## Defining the State Machine Class
 
 To define a [`StateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) class, you need to specify the [`initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-3) property. 
-- For a [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine), the [`NonLinearStateMachine::initStates`]() property requires a map of states using the previously defined `Enum` class. 
-- For a [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine), the [`LinearStateMachine::initStates`]() property requires a list of states.
+- For a [`NonLinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#nonlinearstatemachine), the [`NonLinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-4) property requires a map of states using the previously defined `Enum` class. 
+- For a [`LinearStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#linearstatemachine), the [`LinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-5) property requires a list of states.
 
 <br>
 
@@ -135,7 +135,7 @@ class ExampleLinearStateMachine(owner: JavaPlugin)
 
 Both [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) and [`StateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) classes inherit from the [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class, which provides basic methods and properties for a state. The [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class is also used as the type parameter for the [`initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-3) property, making it possible to nest state machines.
 
-Each time a state is disabled, the state machine creates a new instance of the [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class to reset its memory. This is why both the [`NonLinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-3) and the [`LinearStateMachine::initStates`]() property requires a lambda function that returns an instance of a [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class, instead of the instance itself.
+Each time a state is disabled, the state machine creates a new instance of the [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class to reset its memory. This is why both the [`NonLinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-4) and the [`LinearStateMachine::initStates`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-5) property requires a lambda function that returns an instance of a [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate) class, instead of the instance itself.
 <br><br><br>
 
 # Transitions & Event Handling
@@ -164,13 +164,13 @@ class MyFirstNonLinearState(owner: JavaPlugin, override val parentStateMachine: 
 ```
 <br>
 
-The [`onEnable()`]() method of `MyFirstNonLinearState` schedules a task that will run after 5 seconds. When the task is executed, it calls the [`goto()`]() method on the [`parentStateMachine`]() property, which causes the state machine to transition to the state represented by `ExampleStateEnum.STATE_2` in the states map. 
+The [`onEnable()`](https://github.com/Dearliet/StateControl/wiki/Documentation#onenable) method of `MyFirstNonLinearState` schedules a task that will run after 5 seconds. When the task is executed, it calls the [`goto()`](https://github.com/Dearliet/StateControl/wiki/Documentation#gotostatekey) method on the [`State::parentStateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#properties-1) property, which causes the state machine to transition to the state represented by `ExampleStateEnum.STATE_2` in the states map. 
 
-An alternative, simpler way to achieve this automatic transition is to use the [`TimerState`]() class, a built-in extension of the [`State`]() class.
+An alternative, simpler way to achieve this automatic transition is to use the [`TimerState`](https://github.com/Dearliet/StateControl/wiki/Documentation#timerstate) class, a built-in extension of the [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) class.
 
 <br>
 
-> Here's an alternate example using the [`TimerState`]() class:
+> Here's an alternate example using the [`TimerState`](https://github.com/Dearliet/StateControl/wiki/Documentation#timerstate) class:
 
 ```kotlin
 class MyFirstNonLinearState(owner: JavaPlugin, override val parentStateMachine: ExampleNonLinearStateMachine)
@@ -191,7 +191,7 @@ class MyFirstNonLinearState(owner: JavaPlugin, override val parentStateMachine: 
 
 ## Performing an Event-driven Transition
 
-To handle events, the [`State`]() and [`StateMachine`]() classes use the `Listener` interface inherited from their parent class, [`BaseState`](). When a state is enabled, its event handlers are automatically registered, and when it's disabled, they're unregistered.
+To handle events, the [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) and [`StateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) classes use the `Listener` interface inherited from their parent class, [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate). When a state is enabled, its event handlers are automatically registered, and when it's disabled, they're unregistered.
 
 <br>
 
@@ -211,12 +211,12 @@ class MySecondNonLinearState(owner: JavaPlugin, override val parentStateMachine:
 ```
 <br>
 
-In this example, the `MySecondNonLinearState` class listens for a `BlockBreakEvent`. If a dirt block is broken, the state machine will transition to the state represented by `ExampleStateEnum.STATE_1` in the states map using the [`goto()`]() method.
+In this example, the `MySecondNonLinearState` class listens for a `BlockBreakEvent`. If a dirt block is broken, the state machine will transition to the state represented by `ExampleStateEnum.STATE_1` in the states map using the [`goto()`](https://github.com/Dearliet/StateControl/wiki/Documentation#gotostatekey) method.
 <br><br><br>
 
 # Starting the State Machine
 
-Lastly, to start a state machine, simply create an instance of it and call its [`start()`]() method.
+Lastly, to start a state machine, simply create an instance of it and call its [`start()`](https://github.com/Dearliet/StateControl/wiki/Documentation#start) method.
 
 <br>
 
