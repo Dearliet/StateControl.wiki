@@ -191,7 +191,7 @@ class MyFirstNonLinearState(owner: JavaPlugin, override val parentStateMachine: 
 
 ## Performing an Event-driven Transition
 
-To handle events, the [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) and [`StateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) classes use the `Listener` interface inherited from their parent class, [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate). When a state is enabled, its event handlers are automatically registered, and when it's disabled, they're unregistered.
+To handle events, the [`State`](https://github.com/Dearliet/StateControl/wiki/Documentation#state) and [`StateMachine`](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) classes use the [`Listener`](https://jd.papermc.io/paper/1.19/org/bukkit/event/Listener.html) interface inherited from their parent class, [`BaseState`](https://github.com/Dearliet/StateControl/wiki/Documentation#basestate). When a state is enabled, its event handlers are automatically registered, and when it's disabled, they're unregistered.
 
 <br>
 
