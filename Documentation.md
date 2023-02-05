@@ -156,6 +156,33 @@ Called when the `StateMachine` transitions to another `BaseState`.
 
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
+# NonLinearStateMachine
+> Type `abstract class` `<T, E: Enum<E>>` **:** [StateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) `<T, E>`    
+
+`NonLinearStateMachine` is a concrete implementation of `StateMachine` that allows for traversing through a set of states in a non-linear fashion.
+<br/><br/>
+
+## Properties
+Name | Type | Description
+-- | -- | --
+`└initStates` | `LinkedHashMap<E, () -> BaseState<T>>` | A `LinkedHashMap` that holds the constructors or factories.
+
+<br/>
+
+## Methods
+### `goto(stateKey)`
+> Returns `Unit`  
+>
+> Throws `IllegalArgumentException` if the provided `stateKey` is invalid
+
+Name | Datatype | Description
+-- | -- | --
+`stateKey` | `E` | The key of the `BaseState` to transition to.
+
+Transitions to the `BaseState` represented by `stateKey` in the `initStates` map.
+
+<br/><br/><br/><br/><br/><br/><br/><br/>
+
 # LinearStateMachine
 > Type `abstract class` `<T>` **:** [StateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) `<T, Int>`   
 
@@ -192,32 +219,5 @@ Called when `next()` is triggered and the state machine detects that the target 
 > Returns `Unit`
 
 Called when `previous()` is triggered and the state machine detects that the target index is not within the bounds of the `initStates` map.
-
-<br/><br/><br/><br/><br/><br/><br/><br/>
-
-# NonLinearStateMachine
-> Type `abstract class` `<T, E: Enum<E>>` **:** [StateMachine](https://github.com/Dearliet/StateControl/wiki/Documentation#statemachine) `<T, E>`    
-
-`NonLinearStateMachine` is a concrete implementation of `StateMachine` that allows for traversing through a set of states in a non-linear fashion.
-<br/><br/>
-
-## Properties
-Name | Type | Description
--- | -- | --
-`└initStates` | `LinkedHashMap<E, () -> BaseState<T>>` | A `LinkedHashMap` that holds the constructors or factories.
-
-<br/>
-
-## Methods
-### `goto(stateKey)`
-> Returns `Unit`  
->
-> Throws `IllegalArgumentException` if the provided `stateKey` is invalid
-
-Name | Datatype | Description
--- | -- | --
-`stateKey` | `E` | The key of the `BaseState` to transition to.
-
-Transitions to the `BaseState` represented by `stateKey` in the `initStates` map.
 
 <br><br>
