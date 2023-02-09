@@ -17,9 +17,8 @@ Name | Datatype | Description
 `plugin` | `JavaPlugin` | The plugin to be used.
 
 Sets the implementation to be used by the framework.
-<br/><br/>
 
-<br>
+<br/><br/><br/><br/><br/><br/><br/><br/>
 
 # BaseState
 > Type `sealed class` `<T: Any>` : [Listener](https://jd.papermc.io/paper/1.19/org/bukkit/event/Listener.html)   
